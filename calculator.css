@@ -1,0 +1,22 @@
+.calculator {
+  background-color: lightblue;
+  width: 230px;
+  padding: 20px;
+}
+.display {
+  height: 40px;
+  width: 190px;
+  border: 1px solid lightblue;
+  border-radius: 5px;
+  color: black;
+  background-color: grey;
+  margin-bottom: 10px;
+  text-align: right;
+}
+
+.buttons {
+  font-size: 24px;
+  width: 200px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
