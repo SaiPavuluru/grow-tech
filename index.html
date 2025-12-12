@@ -3,20 +3,124 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Registration Form</title>
   </head>
+
   <body>
-    <h1
-      style="
-        background-color: blue;
-        padding: 2px;
-        color: orange;
-        margin: 5px;
-        text-align: center;
-        border-radius: 100px;
-      "
-    >
-      good
-    </h1>
+    <h1>Registration Form</h1>
+
+    <form action="">
+      <table>
+        <tr>
+          <td><label for="fn">First Name</label></td>
+          <td>
+            <input id="fn" type="text" placeholder="Enter your First Name" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="mn">Middle Name</label></td>
+          <td>
+            <input id="mn" type="text" placeholder="Enter your Middle Name" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="ln">Last Name</label></td>
+          <td>
+            <input id="ln" type="text" placeholder="Enter your Last Name" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="mobile">Mobile Number</label></td>
+          <td>
+            <input id="mobile" type="tel" placeholder="Enter mobile number" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td>
+            <input id="email" type="email" placeholder="Enter your Email" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="pass">Password</label></td>
+          <td>
+            <input id="pass" type="password" placeholder="Enter password" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="cpass">Confirm Password</label></td>
+          <td>
+            <input id="cpass" type="password" placeholder="Confirm password" />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="dob">DOB</label></td>
+          <td><input id="dob" type="date" /></td>
+        </tr>
+
+        <tr>
+          <td><label>Gender</label></td>
+          <td>
+            <input type="radio" name="gender" value="male" /> Male
+            <input type="radio" name="gender" value="female" /> Female
+            <input type="radio" name="gender" value="others" /> Others
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="country">Select Country</label></td>
+          <td>
+            <select id="country">
+              <option value="usa">USA</option>
+              <option value="india">India</option>
+              <option value="un">UN</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="file">Choose File</label></td>
+          <td><input id="file" type="file" /></td>
+        </tr>
+
+        <tr>
+          <td><label for="program">Select Program</label></td>
+          <td>
+            <select id="program">
+              <option value="Python">Python</option>
+              <option value="Java">Java</option>
+              <option value="Html">HTML</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label>Select Mode</label></td>
+          <td>
+            <input type="radio" name="mode" value="online" /> Online
+            <input type="radio" name="mode" value="offline" /> Offline
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="comments">Comments</label></td>
+          <td>
+            <textarea id="comments" rows="5" cols="22"></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td><input type="reset" /></td>
+          <td><input type="submit" /></td>
+        </tr>
+      </table>
+    </form>
   </body>
 </html>

@@ -303,59 +303,72 @@
 
     <h1>Course Registration Form</h1>
     <form action="">
-      <label for="FN">First Name</label>
-      <input
-        placeholder="Enter First Name "
-        type="text"
-        name="FN"
-        id=""
-      /><br />
-      <label for="LN">Last Name</label>
-      <input placeholder="Enter Last Name " type="text" name="LN" id="" /><br />
-      <label for="mn">Mobile Number</label>
-      <input placeholder="Enter Mobile Number" type="tel" /><br />
-      <label for="email">email</label>
-      <input placeholder="Enter Email" type="email" /><br />
-      <label for="pasword">password</label>
-      <input placeholder="Enter Password" type="pasword" /><br />
-      <label for="Confom pasword">Confom password</label>
-      <input placeholder="Enter Confom password" type="pasword" /><br />
-      <label for="DOB">DOB</label>
-      <input type="date" /><br />
-      <label for="gender">Gender</label>
+      <fieldset>
+        First Name <br />
+        <input
+          placeholder="Enter First Name "
+          type="text"
+          name="FN"
+          id=""
+        /><br />
+        Last Name <br />
+        <input
+          placeholder="Enter Last Name "
+          type="text"
+          name="LN"
+          id=""
+        /><br />
+        Mobile Number <br />
+        <input placeholder="Enter Mobile Number" type="tel" /><br />
+        email <br />
+        <input placeholder="Enter Email" type="email" /><br />
+        password <br />
+        <input placeholder="Enter Password" type="pasword" /><br />
+        Confom password <br />
+        <input placeholder="Enter Confom password" type="pasword" /><br />
+        DOB <br />
+        <input type="date" /><br />
+        Gender <br />
 
-      <input type="radio" />Male <input type="radio" />Female
-      <input type="radio" />Others
-      <br />
-      <label for="country">Select Country</label>
-      <select name="Country" id="">
-        <option value="india">INDIA</option>
-        <option value="usa">USa</option>
-        <option value="un">UN</option>
-      </select>
-      <br />
-      <label for="file">Upload File</label>
-      <input type="file" /><br />
-      <input type="reset" /><br />
+        <input type="radio" value="Male" name="Gender" />Male
+        <input type="radio" value="Female" name="Gender" />Female
+        <input type="radio" value="Others" name="Gender" />Others <br />
 
-      <label for="select code">select code</label>
-      <select name="select code" id="">
-        <option value="Python">Python</option>
-        <option value="Java">Java</option>
-        <option value="Html">Html</option></select
-      ><br />
-      <label for="Check Box">Dalivery Mode</label>
-      <input type="checkbox" />Online <input type="checkbox" />Ofline <br />
-      <label for="comments">Comments</label><br />
-      <textarea
-        placeholder="Enter your Comments "
-        rows="5"
-        cols="50"
-        name=""
-        id=""
-      ></textarea
-      ><br />
-      <input type="submit" />
+        Select Country <br />
+        <select name="Country" id="">
+          <option value="india">INDIA</option>
+          <option value="usa">USa</option>
+          <option value="un">UN</option>
+        </select>
+        <br />
+        Upload File <br />
+        <input type="file" /><br />
+        <input type="reset" /><br />
+      </fieldset>
+
+      <fieldset>
+        <label for="select code">select code</label>
+        <select name="select code" id="">
+          <option value="Python">Python</option>
+          <option value="Java">Java</option>
+          <option value="Html">Html</option></select
+        ><br />
+        <label for="">Dalivery Mode</label>
+        <input type="radio" name="mod" />Online
+        <input type="radio" name="mod" />Offline
+        <br />
+
+        <label for="comments">Comments</label><br />
+        <textarea
+          placeholder="Enter your Comments "
+          rows="5"
+          cols="50"
+          name=""
+          id=""
+        ></textarea
+        ><br />
+        <input type="submit" />
+      </fieldset>
     </form>
   </body>
 </html>

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!--  <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -28,4 +28,246 @@
       </form>
     </div>
   </body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Registration Form</title>
+
+<style>
+    body {
+        background: #f5f5f5;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    form {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        width: 450px;
+        box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+    }
+
+    fieldset {
+        margin-bottom: 20px;
+        border: 2px solid #ddd;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    legend {
+        font-weight: bold;
+        padding: 0 10px;
+    }
+
+    label {
+        display: inline-block;
+        width: 150px;
+        margin-bottom: 10px;
+        font-weight: 600;
+    }
+ 
+    input, select, textarea {
+        padding: 7px;
+        width: 60%;
+        margin-bottom: 10px;
+        border: 1px solid #aaa;
+        border-radius: 5px;
+    }
+
+    input[type="radio"] {
+        width: auto;
+        margin-left: 10px;
+    }
+
+    input[type="submit"], input[type="reset"] {
+        width: 100%;
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    input[type="reset"] {
+        background: #dc3545;
+        margin-top: 10px;
+    }
+
+    input[type="submit"]:hover {
+        background: #0056b3;
+    }
+    input[type="reset"]:hover {
+        background: #b1202b;
+    }
+</style>
+</head>
+
+<body>
+
+<form>
+    <h2 style="text-align:center;">Course Registration Form</h2>
+
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="fn">First Name</label>
+        <input type="text" id="fn" placeholder="Enter First Name"><br>
+
+        <label for="ln">Last Name</label>
+        <input type="text" id="ln" placeholder="Enter Last Name"><br>
+
+        <label for="mn">Mobile Number</label>
+        <input type="tel" id="mn" placeholder="Enter Mobile Number"><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter Email"><br>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter Password"><br>
+
+        <label for="cpassword">Confirm Password</label>
+        <input type="password" id="cpassword" placeholder="Confirm Password"><br>
+
+        <label for="dob">DOB</label>
+        <input type="date" id="dob"><br>
+
+        <label>Gender</label>
+        <input type="radio" name="Gender" value="Male"> Male
+        <input type="radio" name="Gender" value="Female"> Female
+        <input type="radio" name="Gender" value="Others"> Others
+        <br><br>
+
+        <label for="country">Country</label>
+        <select id="country">
+            <option>India</option>
+            <option>USA</option>
+            <option>UN</option>
+        </select><br>
+
+        <label for="file">Upload File</label>
+        <input type="file" id="file"><br>
+
+        <input type="reset" value="Reset Form">
+    </fieldset>
+
+    <fieldset>
+        <legend>Course Details</legend>
+
+        <label for="course">Select Course</label>
+        <select id="course">
+            <option>Python</option>
+            <option>Java</option>
+            <option>HTML</option>
+        </select><br>
+
+        <label>Delivery Mode</label>
+        <input type="radio" name="mode" value="Online"> Online
+        <input type="radio" name="mode" value="Offline"> Offline
+        <br><br>
+
+        <label for="comments">Comments</label><br>
+        <textarea id="comments" rows="5" cols="50" placeholder="Write your comments"></textarea>
+    </fieldset>
+
+    <input type="submit" value="Submit Form">
+</form>
+
+</body>
+</html> --> 
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Course Registration Form</h1>
+
+<form>
+
+  <fieldset>
+    <legend>Personal Details</legend>
+
+    First Name <br>
+    <input type="text" placeholder="Enter First Name"><br><br>
+
+    Last Name <br>
+    <input type="text" placeholder="Enter Last Name"><br><br>
+
+    Mobile Number <br>
+    <input type="tel" placeholder="Enter Mobile Number"><br><br>
+
+    Email <br>
+    <input type="email" placeholder="Enter Email"><br><br>
+
+    Password <br>
+    <input type="password" placeholder="Enter Password"><br><br>
+
+    Confirm Password <br>
+    <input type="password" placeholder="Confirm Password"><br><br>
+
+    DOB <br>
+    <input type="date"><br><br>
+
+    Gender <br>
+    <input type="radio" name="g" value="Male"> Male
+    <input type="radio" name="g" value="Female"> Female
+    <input type="radio" name="g" value="Others"> Others
+    <br><br>
+
+    Select Country <br>
+    <select>
+      <option>India</option>
+      <option>USA</option>
+      <option>UN</option>
+    </select>
+    <br><br>
+
+    Upload File <br>
+    <input type="file"><br><br>
+
+    <input type="reset">
+  </fieldset>
+
+  <fieldset>
+    <legend>Course Details</legend>
+
+    Select Course <br>
+    <select>
+      <option>Python</option>
+      <option>Java</option>
+      <option>HTML</option>
+    </select>
+    <br><br>
+
+    Delivery Mode <br>
+    <input type="radio" name="mode" value="Online"> Online
+    <input type="radio" name="mode" value="Offline"> Offline
+    <br><br>
+
+    Comments <br>
+    <textarea rows="5" cols="50" placeholder="Enter your comments"></textarea>
+    <br><br>
+
+    <input type="submit">
+  </fieldset>
+
+</form>
+
+</body>
 </html>
