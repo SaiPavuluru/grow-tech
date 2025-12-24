@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraBrowser | Next Gen Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="browser-app">
+        <!-- Top Navigation Bar -->
+        <div class="top-bar">
+            <!-- Window Controls -->
+            <div class="window-controls">
+                <span class="dot close"></span>
+                <span class="dot minimize"></span>
+                <span class="dot maximize"></span>
+            </div>
+
+            <!-- Tabs Container -->
+            <div class="tabs-container">
+                <div class="tab active">
+                    <img src="https://www.google.com/favicon.ico" alt="icon">
+                    <span>New Tab</span>
+                    <i class="fas fa-times close-tab"></i>
+                </div>
+                <div class="tab">
+                    <i class="fa-brands fa-youtube" style="color: #ff0000;"></i>
+                    <span>YouTube</span>
+                </div>
+                <div class="add-tab"><i class="fas fa-plus"></i></div>
+            </div>
+        </div>
+
+        <!-- Address Bar Area -->
+        <div class="address-bar-container">
+            <div class="nav-controls">
+                <button><i class="fas fa-arrow-left"></i></button>
+                <button><i class="fas fa-arrow-right"></i></button>
+                <button><i class="fas fa-rotate-right"></i></button>
+            </div>
+
+            <div class="omnibar">
+                <i class="fas fa-shield-halved shield-icon"></i>
+                <input type="text" id="url-input" placeholder="Search with Ultra or enter address">
+                <i class="fas fa-star bookmark-icon"></i>
+            </div>
+
+            <div class="extensions">
+                <div class="ext-icon"><i class="fas fa-puzzle-piece"></i></div>
+                <div class="ext-icon user-profile"><img src="https://ui-avatars.com/api/?name=User&background=random"
+                        alt="User"></div>
+                <button id="copilot-toggle" class="copilot-btn"><i class="fas fa-robot"></i></button>
+            </div>
+        </div>
+
+        <!-- Main Workspace -->
+        <div class="main-view">
+            <!-- Speed Dial (New Tab Page) -->
+            <div class="speed-dial-container" id="speed-dial">
+                <div class="logo-area">
+                    <h1>Ultra<span class="highlight">Browser</span></h1>
+                </div>
+
+                <div class="search-widget">
+                    <input type="text" placeholder="Search the web...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="sites-grid">
+                    <a href="#" class="site-card">
+                        <div class="icon youtube"><i class="fa-brands fa-youtube"></i></div>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="#" class="site-card">
+                        <div class="icon twitter"><i class="fa-brands fa-twitter"></i></div>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="#" class="site-card">
+                        <div class="icon instagram"><i class="fa-brands fa-instagram"></i></div>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="site-card">
+                        <div class="icon github"><i class="fa-brands fa-github"></i></div>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" class="site-card add-site">
+                        <div class="icon"><i class="fas fa-plus"></i></div>
+                        <span>Add Site</span>
+                    </a>
+                </div>
+
+                <div class="shield-stats">
+                    <div class="stat">
+                        <span class="count">1,342</span>
+                        <span class="label">Trackers Blocked</span>
+                    </div>
+                    <div class="stat">
+                        <span class="count">45MB</span>
+                        <span class="label">Bandwidth Saved</span>
+                    </div>
+                    <div class="stat">
+                        <span class="count">2.4s</span>
+                        <span class="label">Time Saved</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Copilot Sidebar -->
+        <div class="copilot-sidebar" id="copilot-panel">
+            <div class="copilot-header">
+                <h3><i class="fas fa-robot"></i> Ultra Copilot</h3>
+                <button id="close-copilot"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="chat-area" id="chat-history">
+                <div class="msg ai">
+                    <p>Hello! I'm your Ultra Assistant. How can I help you browse faster today?</p>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="quick-actions">
+                    <button class="pill">Summarize Page</button>
+                    <button class="pill">Translate</button>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="chat-input" placeholder="Ask anything...">
+                    <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
